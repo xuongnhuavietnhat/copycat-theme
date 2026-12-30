@@ -70,3 +70,7 @@ Hãy học bố cục, nhịp trang và cách giải quyết nhu cầu của kh�
 ## Góp ý
 
 Gặp lỗi giao diện chưa có trong [bảng lỗi](skills/copycat-theme/references/loi-thuong-gap.md), hãy mở issue hoặc gửi pull request với ba thông tin: triệu chứng, nguyên nhân đã xác nhận, cách sửa.
+
+## Giấy phép
+
+[MIT](LICENSE). Bạn được dùng, sửa và chia sẻ lại, kể cả cho mục đích kinh doanh, miễn là giữ dòng bản quyền.
